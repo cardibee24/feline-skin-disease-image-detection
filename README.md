@@ -25,13 +25,14 @@ An AI-powered web application that detects feline skin diseases from images usin
 
 | Detail | Value |
 |---|---|
-| Architecture | ResNet18 (Transfer Learning) |
+| Architecture | MobileNetV2 (Transfer Learning) |
 | Pretrained On | ImageNet |
 | Preprocessing | CLAHE + Normalization |
 | Augmentation | Flip, Rotation, Colour Jitter |
-| Explainability | Grad-CAM (layer4) |
-| Overall Accuracy | 94.11% |
-| Macro F1-Score | 94.06% |
+| Explainability | Grad-CAM++ (multi-layer, last feature blocks) |
+| Validation Accuracy | 95.14% (1,771 images) |
+| Macro F1-Score | 95.25% |
+| Held-out Benchmark Accuracy | 93.33% (60 images, with CLAHE) |
 
 ---
 

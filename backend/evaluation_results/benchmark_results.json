@@ -1,73 +1,5 @@
 [
   {
-    "timestamp": "2026-08-13T08:54:05",
-    "model": "resnet18",
-    "clahe": false,
-    "accuracy": 0.85,
-    "macro_f1": 0.8541,
-    "per_class": {
-      "flea": {
-        "precision": 0.875,
-        "recall": 0.7778,
-        "f1_score": 0.8235,
-        "support": 9
-      },
-      "healthy": {
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1_score": 1.0,
-        "support": 10
-      },
-      "ringworm": {
-        "precision": 0.6667,
-        "recall": 0.9091,
-        "f1_score": 0.7692,
-        "support": 11
-      },
-      "scabies": {
-        "precision": 1.0,
-        "recall": 0.7,
-        "f1_score": 0.8235,
-        "support": 10
-      }
-    },
-    "confusion_matrix": {
-      "labels": [
-        "flea",
-        "healthy",
-        "ringworm",
-        "scabies"
-      ],
-      "matrix": [
-        [
-          7,
-          0,
-          2,
-          0
-        ],
-        [
-          0,
-          10,
-          0,
-          0
-        ],
-        [
-          1,
-          0,
-          10,
-          0
-        ],
-        [
-          0,
-          0,
-          3,
-          7
-        ]
-      ]
-    },
-    "total_samples": 40
-  },
-  {
     "timestamp": "2026-08-13T08:59:16",
     "model": "resnet18",
     "clahe": false,
@@ -204,74 +136,6 @@
     "total_samples": 40
   },
   {
-    "timestamp": "2026-08-13T08:59:20",
-    "model": "mobilenetv2",
-    "clahe": false,
-    "accuracy": 0.95,
-    "macro_f1": 0.9513,
-    "per_class": {
-      "flea": {
-        "precision": 1.0,
-        "recall": 0.8889,
-        "f1_score": 0.9412,
-        "support": 9
-      },
-      "healthy": {
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1_score": 1.0,
-        "support": 10
-      },
-      "ringworm": {
-        "precision": 0.8462,
-        "recall": 1.0,
-        "f1_score": 0.9167,
-        "support": 11
-      },
-      "scabies": {
-        "precision": 1.0,
-        "recall": 0.9,
-        "f1_score": 0.9474,
-        "support": 10
-      }
-    },
-    "confusion_matrix": {
-      "labels": [
-        "flea",
-        "healthy",
-        "ringworm",
-        "scabies"
-      ],
-      "matrix": [
-        [
-          8,
-          0,
-          1,
-          0
-        ],
-        [
-          0,
-          10,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          11,
-          0
-        ],
-        [
-          0,
-          0,
-          1,
-          9
-        ]
-      ]
-    },
-    "total_samples": 40
-  },
-  {
     "timestamp": "2026-08-13T08:59:40",
     "model": "resnet18",
     "clahe": true,
@@ -402,74 +266,6 @@
           0,
           1,
           8
-        ]
-      ]
-    },
-    "total_samples": 40
-  },
-  {
-    "timestamp": "2026-08-13T08:59:49",
-    "model": "mobilenetv2",
-    "clahe": true,
-    "accuracy": 0.9,
-    "macro_f1": 0.9019,
-    "per_class": {
-      "flea": {
-        "precision": 0.8,
-        "recall": 0.8889,
-        "f1_score": 0.8421,
-        "support": 9
-      },
-      "healthy": {
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1_score": 1.0,
-        "support": 10
-      },
-      "ringworm": {
-        "precision": 0.8182,
-        "recall": 0.8182,
-        "f1_score": 0.8182,
-        "support": 11
-      },
-      "scabies": {
-        "precision": 1.0,
-        "recall": 0.9,
-        "f1_score": 0.9474,
-        "support": 10
-      }
-    },
-    "confusion_matrix": {
-      "labels": [
-        "flea",
-        "healthy",
-        "ringworm",
-        "scabies"
-      ],
-      "matrix": [
-        [
-          8,
-          0,
-          1,
-          0
-        ],
-        [
-          0,
-          10,
-          0,
-          0
-        ],
-        [
-          2,
-          0,
-          9,
-          0
-        ],
-        [
-          0,
-          0,
-          1,
-          9
         ]
       ]
     },
@@ -648,6 +444,642 @@
         "true_label": "scabies",
         "predicted_label": "ringworm",
         "confidence": 0.7024
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-08-22T10:37:14",
+    "model": "resnet18",
+    "clahe": true,
+    "accuracy": 0.8833,
+    "macro_f1": 0.8867,
+    "per_class": {
+      "flea": {
+        "precision": 1.0,
+        "recall": 0.7857,
+        "f1_score": 0.88,
+        "support": 14
+      },
+      "healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 15
+      },
+      "ringworm": {
+        "precision": 0.6957,
+        "recall": 1.0,
+        "f1_score": 0.8205,
+        "support": 16
+      },
+      "scabies": {
+        "precision": 1.0,
+        "recall": 0.7333,
+        "f1_score": 0.8462,
+        "support": 15
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "flea",
+        "healthy",
+        "ringworm",
+        "scabies"
+      ],
+      "matrix": [
+        [
+          11,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          11
+        ]
+      ]
+    },
+    "total_samples": 60,
+    "misclassified": [
+      {
+        "file": "143867586_10226592175940714_8038162198825059119_n_jpg.rf.e0d1c4e1c37b2cde4d66327b0c5396b3.jpg",
+        "true_label": "flea",
+        "predicted_label": "ringworm",
+        "confidence": 0.605
+      },
+      {
+        "file": "flea-allergy_0008_jpg.rf.2032f82db5fb62b060744827e1ac3b07.jpg",
+        "true_label": "flea",
+        "predicted_label": "ringworm",
+        "confidence": 0.6951
+      },
+      {
+        "file": "flea-allergy_0016_jpg.rf.7eb80674fa0cbf06f66a8c1156910269.jpg",
+        "true_label": "flea",
+        "predicted_label": "ringworm",
+        "confidence": 0.6469
+      },
+      {
+        "file": "FuJhd6macAA3Asf_jpg.rf.b30bb461fe2e09031ec2ebac380bb8f0.jpg",
+        "true_label": "scabies",
+        "predicted_label": "ringworm",
+        "confidence": 0.354
+      },
+      {
+        "file": "Screenshot 2024-11-16 181330.png",
+        "true_label": "scabies",
+        "predicted_label": "ringworm",
+        "confidence": 0.7902
+      },
+      {
+        "file": "s6_jpeg_jpg.rf.53f40b6d6aaa9e76f38cbfcdd2d87f95.jpg",
+        "true_label": "scabies",
+        "predicted_label": "ringworm",
+        "confidence": 0.4123
+      },
+      {
+        "file": "user_correction_1.jpg",
+        "true_label": "scabies",
+        "predicted_label": "ringworm",
+        "confidence": 0.5499
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-08-22T10:37:20",
+    "model": "resnet50",
+    "clahe": true,
+    "accuracy": 0.9,
+    "macro_f1": 0.9015,
+    "per_class": {
+      "flea": {
+        "precision": 0.7647,
+        "recall": 0.9286,
+        "f1_score": 0.8387,
+        "support": 14
+      },
+      "healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 15
+      },
+      "ringworm": {
+        "precision": 0.8667,
+        "recall": 0.8125,
+        "f1_score": 0.8387,
+        "support": 16
+      },
+      "scabies": {
+        "precision": 1.0,
+        "recall": 0.8667,
+        "f1_score": 0.9286,
+        "support": 15
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "flea",
+        "healthy",
+        "ringworm",
+        "scabies"
+      ],
+      "matrix": [
+        [
+          13,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          13,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          13
+        ]
+      ]
+    },
+    "total_samples": 60,
+    "misclassified": [
+      {
+        "file": "143867586_10226592175940714_8038162198825059119_n_jpg.rf.e0d1c4e1c37b2cde4d66327b0c5396b3.jpg",
+        "true_label": "flea",
+        "predicted_label": "ringworm",
+        "confidence": 0.7694
+      },
+      {
+        "file": "Image_7.jpg",
+        "true_label": "ringworm",
+        "predicted_label": "flea",
+        "confidence": 0.5731
+      },
+      {
+        "file": "image29_jpg.rf.ebf40ff6c0c0eb9cf1e7082356a6ea59.jpg",
+        "true_label": "ringworm",
+        "predicted_label": "flea",
+        "confidence": 0.5864
+      },
+      {
+        "file": "image88_jpg.rf.85fcaf7adc26e0a09bf6865c8d0dc7b5.jpg",
+        "true_label": "ringworm",
+        "predicted_label": "flea",
+        "confidence": 0.8474
+      },
+      {
+        "file": "FuJhd6macAA3Asf_jpg.rf.b30bb461fe2e09031ec2ebac380bb8f0.jpg",
+        "true_label": "scabies",
+        "predicted_label": "ringworm",
+        "confidence": 0.4944
+      },
+      {
+        "file": "Screenshot 2024-11-16 181330.png",
+        "true_label": "scabies",
+        "predicted_label": "flea",
+        "confidence": 0.4923
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-08-22T10:37:22",
+    "model": "mobilenetv2",
+    "clahe": true,
+    "accuracy": 0.9333,
+    "macro_f1": 0.9343,
+    "per_class": {
+      "flea": {
+        "precision": 0.8667,
+        "recall": 0.9286,
+        "f1_score": 0.8966,
+        "support": 14
+      },
+      "healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 15
+      },
+      "ringworm": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1_score": 0.875,
+        "support": 16
+      },
+      "scabies": {
+        "precision": 1.0,
+        "recall": 0.9333,
+        "f1_score": 0.9655,
+        "support": 15
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "flea",
+        "healthy",
+        "ringworm",
+        "scabies"
+      ],
+      "matrix": [
+        [
+          13,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          14
+        ]
+      ]
+    },
+    "total_samples": 60,
+    "misclassified": [
+      {
+        "file": "143867586_10226592175940714_8038162198825059119_n_jpg.rf.e0d1c4e1c37b2cde4d66327b0c5396b3.jpg",
+        "true_label": "flea",
+        "predicted_label": "ringworm",
+        "confidence": 0.6998
+      },
+      {
+        "file": "image29_jpg.rf.ebf40ff6c0c0eb9cf1e7082356a6ea59.jpg",
+        "true_label": "ringworm",
+        "predicted_label": "flea",
+        "confidence": 0.4814
+      },
+      {
+        "file": "image88_jpg.rf.85fcaf7adc26e0a09bf6865c8d0dc7b5.jpg",
+        "true_label": "ringworm",
+        "predicted_label": "flea",
+        "confidence": 0.8167
+      },
+      {
+        "file": "Screenshot 2024-11-16 181330.png",
+        "true_label": "scabies",
+        "predicted_label": "ringworm",
+        "confidence": 0.7024
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-08-22T10:37:55",
+    "model": "resnet18",
+    "clahe": false,
+    "accuracy": 0.8833,
+    "macro_f1": 0.8865,
+    "per_class": {
+      "flea": {
+        "precision": 0.9167,
+        "recall": 0.7857,
+        "f1_score": 0.8462,
+        "support": 14
+      },
+      "healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 15
+      },
+      "ringworm": {
+        "precision": 0.7143,
+        "recall": 0.9375,
+        "f1_score": 0.8108,
+        "support": 16
+      },
+      "scabies": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1_score": 0.8889,
+        "support": 15
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "flea",
+        "healthy",
+        "ringworm",
+        "scabies"
+      ],
+      "matrix": [
+        [
+          11,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          12
+        ]
+      ]
+    },
+    "total_samples": 60,
+    "misclassified": [
+      {
+        "file": "1000010593_x4.jpg",
+        "true_label": "flea",
+        "predicted_label": "ringworm",
+        "confidence": 0.5185
+      },
+      {
+        "file": "143867586_10226592175940714_8038162198825059119_n_jpg.rf.e0d1c4e1c37b2cde4d66327b0c5396b3.jpg",
+        "true_label": "flea",
+        "predicted_label": "ringworm",
+        "confidence": 0.7217
+      },
+      {
+        "file": "flea-allergy_0008_jpg.rf.2032f82db5fb62b060744827e1ac3b07.jpg",
+        "true_label": "flea",
+        "predicted_label": "ringworm",
+        "confidence": 0.5463
+      },
+      {
+        "file": "image88_jpg.rf.85fcaf7adc26e0a09bf6865c8d0dc7b5.jpg",
+        "true_label": "ringworm",
+        "predicted_label": "flea",
+        "confidence": 0.6559
+      },
+      {
+        "file": "Screenshot 2024-11-16 181330.png",
+        "true_label": "scabies",
+        "predicted_label": "ringworm",
+        "confidence": 0.7235
+      },
+      {
+        "file": "s6_jpeg_jpg.rf.53f40b6d6aaa9e76f38cbfcdd2d87f95.jpg",
+        "true_label": "scabies",
+        "predicted_label": "ringworm",
+        "confidence": 0.5861
+      },
+      {
+        "file": "user_correction_1.jpg",
+        "true_label": "scabies",
+        "predicted_label": "ringworm",
+        "confidence": 0.953
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-08-22T10:38:00",
+    "model": "resnet50",
+    "clahe": false,
+    "accuracy": 0.8333,
+    "macro_f1": 0.8356,
+    "per_class": {
+      "flea": {
+        "precision": 0.7857,
+        "recall": 0.7857,
+        "f1_score": 0.7857,
+        "support": 14
+      },
+      "healthy": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1_score": 0.9677,
+        "support": 15
+      },
+      "ringworm": {
+        "precision": 0.6842,
+        "recall": 0.8125,
+        "f1_score": 0.7429,
+        "support": 16
+      },
+      "scabies": {
+        "precision": 1.0,
+        "recall": 0.7333,
+        "f1_score": 0.8462,
+        "support": 15
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "flea",
+        "healthy",
+        "ringworm",
+        "scabies"
+      ],
+      "matrix": [
+        [
+          11,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          13,
+          0
+        ],
+        [
+          0,
+          1,
+          3,
+          11
+        ]
+      ]
+    },
+    "total_samples": 60,
+    "misclassified": [
+      {
+        "file": "1000010593_x4.jpg",
+        "true_label": "flea",
+        "predicted_label": "ringworm",
+        "confidence": 0.7733
+      },
+      {
+        "file": "143867586_10226592175940714_8038162198825059119_n_jpg.rf.e0d1c4e1c37b2cde4d66327b0c5396b3.jpg",
+        "true_label": "flea",
+        "predicted_label": "ringworm",
+        "confidence": 0.7724
+      },
+      {
+        "file": "flea-allergy_0008_jpg.rf.2032f82db5fb62b060744827e1ac3b07.jpg",
+        "true_label": "flea",
+        "predicted_label": "ringworm",
+        "confidence": 0.6472
+      },
+      {
+        "file": "Image_7.jpg",
+        "true_label": "ringworm",
+        "predicted_label": "flea",
+        "confidence": 0.6253
+      },
+      {
+        "file": "image29_jpg.rf.ebf40ff6c0c0eb9cf1e7082356a6ea59.jpg",
+        "true_label": "ringworm",
+        "predicted_label": "flea",
+        "confidence": 0.5159
+      },
+      {
+        "file": "image88_jpg.rf.85fcaf7adc26e0a09bf6865c8d0dc7b5.jpg",
+        "true_label": "ringworm",
+        "predicted_label": "flea",
+        "confidence": 0.7659
+      },
+      {
+        "file": "FuJhd6macAA3Asf_jpg.rf.b30bb461fe2e09031ec2ebac380bb8f0.jpg",
+        "true_label": "scabies",
+        "predicted_label": "healthy",
+        "confidence": 0.4794
+      },
+      {
+        "file": "Screenshot 2024-11-16 181330.png",
+        "true_label": "scabies",
+        "predicted_label": "ringworm",
+        "confidence": 0.5186
+      },
+      {
+        "file": "s6_jpeg_jpg.rf.53f40b6d6aaa9e76f38cbfcdd2d87f95.jpg",
+        "true_label": "scabies",
+        "predicted_label": "ringworm",
+        "confidence": 0.461
+      },
+      {
+        "file": "user_correction_1.jpg",
+        "true_label": "scabies",
+        "predicted_label": "ringworm",
+        "confidence": 0.6335
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-08-22T10:38:01",
+    "model": "mobilenetv2",
+    "clahe": false,
+    "accuracy": 0.9667,
+    "macro_f1": 0.9674,
+    "per_class": {
+      "flea": {
+        "precision": 1.0,
+        "recall": 0.9286,
+        "f1_score": 0.963,
+        "support": 14
+      },
+      "healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 15
+      },
+      "ringworm": {
+        "precision": 0.8889,
+        "recall": 1.0,
+        "f1_score": 0.9412,
+        "support": 16
+      },
+      "scabies": {
+        "precision": 1.0,
+        "recall": 0.9333,
+        "f1_score": 0.9655,
+        "support": 15
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "flea",
+        "healthy",
+        "ringworm",
+        "scabies"
+      ],
+      "matrix": [
+        [
+          13,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          14
+        ]
+      ]
+    },
+    "total_samples": 60,
+    "misclassified": [
+      {
+        "file": "143867586_10226592175940714_8038162198825059119_n_jpg.rf.e0d1c4e1c37b2cde4d66327b0c5396b3.jpg",
+        "true_label": "flea",
+        "predicted_label": "ringworm",
+        "confidence": 0.8433
+      },
+      {
+        "file": "Screenshot 2024-11-16 181330.png",
+        "true_label": "scabies",
+        "predicted_label": "ringworm",
+        "confidence": 0.8928
       }
     ]
   }
