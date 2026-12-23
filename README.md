@@ -7,6 +7,24 @@ An AI-powered web application that detects feline skin diseases from images usin
 
 ---
 
+## Screenshots
+
+<!-- Save your screenshots in docs/screenshots/ using these file names -->
+
+| Upload & Analyze | Prediction + Grad-CAM |
+|---|---|
+| ![Upload page](docs/screenshots/upload.png) | ![Prediction result with Grad-CAM heatmap](docs/screenshots/result.png) |
+
+| Scan History | Dark Mode / About |
+|---|---|
+| ![Scan history](docs/screenshots/history.png) | ![About modal with metrics](docs/screenshots/about.png) |
+
+**Model evaluation (MobileNetV2 + CLAHE confusion matrix):**
+
+![Confusion matrix](backend/evaluation_results/confusion_matrix_mobilenetv2_clahe.png)
+
+---
+
 ## Features
 
 - **4-class skin disease classification** — Scabies, Ringworm, Flea, Healthy
@@ -30,9 +48,12 @@ An AI-powered web application that detects feline skin diseases from images usin
 | Preprocessing | CLAHE + Normalization |
 | Augmentation | Flip, Rotation, Colour Jitter |
 | Explainability | Grad-CAM++ (multi-layer, last feature blocks) |
-| Validation Accuracy | 95.14% (1,771 images) |
-| Macro F1-Score | 95.25% |
-| Held-out Benchmark Accuracy | 93.33% (60 images, with CLAHE) |
+| Test Accuracy | 86.36% (176 photographs) |
+| Test Macro F1-Score | 83.73% |
+| Benchmark Accuracy | 85.00% (60 images) |
+
+Copies of the same photograph are kept in one split. The flea/ringworm second stage
+is off by default because it did not improve results (`ENABLE_STAGE2=1` turns it on).
 
 ---
 
@@ -43,7 +64,8 @@ feline-skin-disease-image-detection/
 ├── backend/
 │   ├── main.py                # FastAPI server + inference + Grad-CAM (the only thing that runs in production)
 │   ├── requirements.txt
-│   ├── training/                # Offline pipeline: prepare data, train, evaluate
+│   ├── retrain_clean/           # Current pipeline: split, train, evaluate, publish to app
+│   ├── training/                # Earlier pipeline (its split let photographs overlap)
 │   │   ├── train.py                 # Stage-1 (4-class) training script
 │   │   ├── train_stage2.py          # Stage-2 flea/ringworm specialist training script
 │   │   ├── evaluate.py              # Stage-1 evaluation (writes models/metrics.json / evaluation_results/metrics_clahe.json)
@@ -95,19 +117,11 @@ cd backend
 pip install -r requirements.txt
 ```
 
-**Prepare dataset** (place raw images in `raw_data/<class>/` first):
+**Rebuild the data, retrain and update the app** (needs an NVIDIA GPU, raw images in `raw_data/<class>/`):
 ```bash
-python training/prepare_dataset.py --source raw_data --output dataset
-```
-
-**Train the model** (`--clahe` produces the weights main.py actually serves, saved to `models/`):
-```bash
-python training/train.py --clahe
-```
-
-**Generate evaluation metrics** (writes `models/metrics.json`, which main.py reads at startup):
-```bash
-python training/evaluate.py --clahe
+python retrain_clean/prepare_split.py
+python retrain_clean/train_eval.py
+python retrain_clean/publish_to_app.py
 ```
 
 **Start the server:**
@@ -151,28 +165,17 @@ Then open `http://localhost:5173` in your browser.
 
 ## First Time Only (After Cloning)
 
-Run these once to set up and train the model:
-
 ```bash
-# 1. Install backend dependencies
+# 1. Install backend dependencies (model weights must be in backend/models/)
 cd backend
 pip install -r requirements.txt
 
-# 2. Prepare dataset (raw images must be in raw_data/<class>/)
-python training/prepare_dataset.py --source raw_data --output dataset
-
-# 3. Train the model — generates models/*_clahe.pth
-python training/train.py --clahe
-
-# 4. Generate performance metrics — generates models/metrics.json
-python training/evaluate.py --clahe
-
-# 5. Start the backend
+# 2. Start the backend
 python main.py
 ```
 
 ```bash
-# 6. In a new terminal — install and start frontend
+# 3. In a new terminal, install and start the frontend
 cd frontend
 npm install
 npm run dev
